@@ -1,0 +1,17 @@
+{
+  "beeps_count": {
+    "patterns": ["pitidos", "beeps", "beep", "sonidos"]
+  },
+  "beeps_type": {
+    "short": ["corto", "cortos", "rápido", "rápidos"],
+    "long": ["largo", "largos", "prolongado", "prolongados"]
+  },
+  "video_out": {
+    "none": ["no video", "no imagen", "pantalla negra", "sin imagen"],
+    "yes": ["si hay video", "imagen presente"]
+  },
+  "fan_spins": {
+    "yes": ["si gira", "funciona", "ventilador encendido"],
+    "no": ["no gira", "detenido", "apagado"]
+  }
+}
