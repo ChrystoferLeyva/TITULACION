@@ -1,17 +1,45 @@
 {
-  "beeps_count": {
-    "patterns": ["pitidos", "beeps", "beep", "sonidos"]
-  },
-  "beeps_type": {
-    "short": ["corto", "cortos", "rápido", "rápidos"],
-    "long": ["largo", "largos", "prolongado", "prolongados"]
+  "beeps": {
+    "keywords": ["pitido","pitidos","beep","beeps","beeping"],
+    "count_patterns": ["\\b(\\d+)\\s*(pitidos|beeps?)\\b", "\\b(hace|hizo)\\s*(\\d+)\\s*(pitidos|beeps?)\\b"],
+    "word_numbers": {
+      "uno": 1,"dos": 2,"tres": 3,"cuatro": 4,"cinco": 5,"seis": 6,"siete": 7,"ocho": 8,"nueve": 9,"diez":10,
+      "once":11,"doce":12,"trece":13,"catorce":14,"quince":15,"veinte":20,"treinta":30,"cuarenta":40,"cincuenta":50
+    },
+    "short": ["corto","cortos","rápido","rápidos","breve","breves"],
+    "long": ["largo","largos","prolongado","prolongados"]
   },
   "video_out": {
-    "none": ["no video", "no imagen", "pantalla negra", "sin imagen"],
-    "yes": ["si hay video", "imagen presente"]
+    "none": ["no da imagen","no da video","sin imagen","pantalla negra","sin señal","no saca video","no muestra imagen"],
+    "flicker": ["parpadea","intermitente","flicker","titila"],
+    "artifacts": ["artefactos","líneas","rayas","glitch"],
+    "yes": ["hay imagen","si da imagen","se ve","sale imagen"]
   },
-  "fan_spins": {
-    "yes": ["si gira", "funciona", "ventilador encendido"],
-    "no": ["no gira", "detenido", "apagado"]
-  }
+  "fan": {
+    "yes": ["gira","gira bien","funciona","está girando","si gira","si está girando"],
+    "no": ["no gira","detenido","no está girando","no funciona"],
+    "loud": ["ruidoso","muy fuerte","suena fuerte","fuerte"],
+    "grinding": ["raspa","rechina","grinding","grinda"]
+  },
+  "hdd": {
+    "clicking": ["clic","click","clic clic","clicking"],
+    "grinding": ["raspa","rechina disco","ruido raro disco"],
+    "silent": ["no se oye el disco","silencioso"],
+    "beeping": ["pitidos disco","beep disco"]
+  },
+  "power": {
+    "no_power": ["no prende","no enciende","no enciende nada","sin energía"],
+    "restarts": ["se reinicia","se reinicio","entra en loop","loop de encendido","se apaga y enciende"],
+    "psu_smell": ["huele a quemado","olor a quemado","olor a quemado en la fuente"]
+  },
+  "bios": {
+    "no_access": ["no entra a bios","no puedo acceder a bios","no me deja entrar al bios"],
+    "access": ["entra a bios","puedo entrar a bios","accedi a bios"]
+  },
+  "os": {
+    "no_boot": ["no pasa de","no arranca","no inicia windows","no arranca el sistema","no pasa de bios"],
+    "bsod": ["pantalla azul","bsod","blue screen","blue screen of death"]
+  },
+  "smoke": ["humo","salió humo","sale humo","olor a quemado","huele a quemado"],
+  "vibration": ["vibra","vibración","vibrando","vibra fuerte"]
 }
