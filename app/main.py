@@ -3,6 +3,7 @@ from fastapi import FastAPI
 # Importar routers
 from app.routers import (
     nlu,
+    debug,
     dialogo,
     infer_reglas,
     infer_bn,
@@ -18,6 +19,7 @@ app = FastAPI(
 
 # Registrar rutas
 app.include_router(nlu.router)
+app.include_router(debug.router)
 app.include_router(dialogo.router)
 app.include_router(infer_reglas.router)
 app.include_router(infer_bn.router)

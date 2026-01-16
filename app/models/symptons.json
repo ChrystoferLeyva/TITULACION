@@ -1,0 +1,20 @@
+{
+  "critical_slots": {
+    "beeps_count": {
+      "priority": 1,
+      "description": "Número total de pitidos al arrancar."
+    },
+    "beeps_type": {
+      "priority": 2,
+      "description": "Tipo de pitido: corto, largo, mezcla, patrón."
+    },
+    "video_out": {
+      "priority": 3,
+      "description": "Estado de salida de video: sin señal, parpadeo, artefactos."
+    },
+    "fan_spins": {
+      "priority": 4,
+      "description": "Si los ventiladores giran o no."
+    }
+  }
+}

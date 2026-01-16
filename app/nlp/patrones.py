@@ -28,8 +28,8 @@ def crear_matcher(nlp, sinonimos):
     matcher.add("VIDEO_ARTIFACTS", [[{"LOWER": {"IN": ["artefactos","líneas","rayas","glitch"]}}]])
 
     # FAN
-    matcher.add("FAN_YES", [[{"LEMMA": {"IN": ["girar","funcionar"]}}, {"IS_ALPHA": True, "OP": "?"}]])
-    matcher.add("FAN_NO", [[{"LOWER": "no"}, {"LEMMA": {"IN": ["girar","funcionar"]}}]])
+    matcher.add("FAN_YES", [[{"LOWER": {"IN": sinonimos["fan"]["yes"]}}]])
+    matcher.add("FAN_NO", [[{"LOWER": {"IN": sinonimos["fan"]["no"]}}]])
     matcher.add("FAN_LOUD", [[{"LOWER": {"IN": sinonimos["fan"]["loud"]}}]])
     matcher.add("FAN_GRINDING", [[{"LOWER": {"IN": sinonimos["fan"]["grinding"]}}]])
 
